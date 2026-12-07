@@ -1,0 +1,1616 @@
+{
+  "candidate_report": "q9_sf0125_validated_candidates_20261202.json",
+  "scale_factor": "0.125",
+  "money_scale": 10000,
+  "epsilon": 1.6,
+  "beta": 0.1,
+  "seed": 69101016,
+  "true_profit_units": 161379860381572,
+  "runs": [
+    {
+      "run": 1,
+      "revenue_units": 236035861021838.34,
+      "cost_units": 88346564666307.84,
+      "profit_units": 147689296355530.5,
+      "absolute_error_units": 13690564026041.5,
+      "relative_error": 0.08483440246924906
+    },
+    {
+      "run": 2,
+      "revenue_units": 241790882151836.9,
+      "cost_units": 87024883015992.28,
+      "profit_units": 154765999135844.62,
+      "absolute_error_units": 6613861245727.375,
+      "relative_error": 0.04098318854712935
+    },
+    {
+      "run": 3,
+      "revenue_units": 237594061121378.25,
+      "cost_units": 88197644218667.64,
+      "profit_units": 149396416902710.62,
+      "absolute_error_units": 11983443478861.375,
+      "relative_error": 0.07425612744073093
+    },
+    {
+      "run": 4,
+      "revenue_units": 236074898274711.12,
+      "cost_units": 89066601289015.05,
+      "profit_units": 147008296985696.06,
+      "absolute_error_units": 14371563395875.938,
+      "relative_error": 0.08905425597652226
+    },
+    {
+      "run": 5,
+      "revenue_units": 235293562099451.88,
+      "cost_units": 87075839236288.52,
+      "profit_units": 148217722863163.38,
+      "absolute_error_units": 13162137518408.625,
+      "relative_error": 0.08155997586865933
+    },
+    {
+      "run": 6,
+      "revenue_units": 236321570375195.3,
+      "cost_units": 7712683323939488.0,
+      "profit_units": -7476361753564293.0,
+      "absolute_error_units": 7637741613945865.0,
+      "relative_error": 47.3277247599975
+    },
+    {
+      "run": 7,
+      "revenue_units": 234915700352490.06,
+      "cost_units": 91704221563717.84,
+      "profit_units": 143211478788772.22,
+      "absolute_error_units": 18168381592799.78,
+      "relative_error": 0.11258146803350706
+    },
+    {
+      "run": 8,
+      "revenue_units": 234193899130688.06,
+      "cost_units": 87908271024390.2,
+      "profit_units": 146285628106297.88,
+      "absolute_error_units": 15094232275274.125,
+      "relative_error": 0.09353231710316771
+    },
+    {
+      "run": 9,
+      "revenue_units": 232990757811724.6,
+      "cost_units": 89106370113954.73,
+      "profit_units": 143884387697769.88,
+      "absolute_error_units": 17495472683802.125,
+      "relative_error": 0.10841174755285596
+    },
+    {
+      "run": 10,
+      "revenue_units": 238301448634713.7,
+      "cost_units": 88755210260163.06,
+      "profit_units": 149546238374550.62,
+      "absolute_error_units": 11833622007021.375,
+      "relative_error": 0.07332774968971692
+    },
+    {
+      "run": 11,
+      "revenue_units": 237641254351893.22,
+      "cost_units": 90071358714042.61,
+      "profit_units": 147569895637850.62,
+      "absolute_error_units": 13809964743721.375,
+      "relative_error": 0.08557427618953584
+    },
+    {
+      "run": 12,
+      "revenue_units": 237184835739304.06,
+      "cost_units": 87665167811235.89,
+      "profit_units": 149519667928068.2,
+      "absolute_error_units": 11860192453503.812,
+      "relative_error": 0.07349239505760614
+    },
+    {
+      "run": 13,
+      "revenue_units": 234114302274179.2,
+      "cost_units": 88986343465029.25,
+      "profit_units": 145127958809149.94,
+      "absolute_error_units": 16251901572422.062,
+      "relative_error": 0.10070588445172475
+    },
+    {
+      "run": 14,
+      "revenue_units": 234497283134168.6,
+      "cost_units": 87505567748462.92,
+      "profit_units": 146991715385705.7,
+      "absolute_error_units": 14388144995866.312,
+      "relative_error": 0.08915700485702799
+    },
+    {
+      "run": 15,
+      "revenue_units": 236677810434003.47,
+      "cost_units": 89852084226272.73,
+      "profit_units": 146825726207730.75,
+      "absolute_error_units": 14554134173841.25,
+      "relative_error": 0.09018556677040718
+    },
+    {
+      "run": 16,
+      "revenue_units": 249328595797493.47,
+      "cost_units": 89804301389666.28,
+      "profit_units": 159524294407827.2,
+      "absolute_error_units": 1855565973744.8125,
+      "relative_error": 0.011498126032315616
+    },
+    {
+      "run": 17,
+      "revenue_units": 237777196562315.28,
+      "cost_units": 87284820422681.88,
+      "profit_units": 150492376139633.4,
+      "absolute_error_units": 10887484241938.594,
+      "relative_error": 0.06746495018768672
+    },
+    {
+      "run": 18,
+      "revenue_units": 235390109772284.72,
+      "cost_units": 88454871079533.81,
+      "profit_units": 146935238692750.9,
+      "absolute_error_units": 14444621688821.094,
+      "relative_error": 0.08950696607784728
+    },
+    {
+      "run": 19,
+      "revenue_units": 239512853236892.84,
+      "cost_units": 88383775613945.89,
+      "profit_units": 151129077622946.94,
+      "absolute_error_units": 10250782758625.062,
+      "relative_error": 0.0635195911955046
+    },
+    {
+      "run": 20,
+      "revenue_units": 233412486424974.1,
+      "cost_units": 86885195733342.56,
+      "profit_units": 146527290691631.53,
+      "absolute_error_units": 14852569689940.469,
+      "relative_error": 0.09203484037489282
+    },
+    {
+      "run": 21,
+      "revenue_units": 244082695480575.22,
+      "cost_units": 90060018506044.3,
+      "profit_units": 154022676974530.94,
+      "absolute_error_units": 7357183407041.0625,
+      "relative_error": 0.04558922897594216
+    },
+    {
+      "run": 22,
+      "revenue_units": 237786118266718.97,
+      "cost_units": 88493914752162.42,
+      "profit_units": 149292203514556.56,
+      "absolute_error_units": 12087656867015.438,
+      "relative_error": 0.07490189196120862
+    },
+    {
+      "run": 23,
+      "revenue_units": 235297673914128.2,
+      "cost_units": 89812373636056.11,
+      "profit_units": 145485300278072.06,
+      "absolute_error_units": 15894560103499.938,
+      "relative_error": 0.09849159657170543
+    },
+    {
+      "run": 24,
+      "revenue_units": 237479203953161.28,
+      "cost_units": 88106629740570.06,
+      "profit_units": 149372574212591.22,
+      "absolute_error_units": 12007286168980.781,
+      "relative_error": 0.07440387010244244
+    },
+    {
+      "run": 25,
+      "revenue_units": 237100883103820.5,
+      "cost_units": 88735453085087.92,
+      "profit_units": 148365430018732.56,
+      "absolute_error_units": 13014430362839.438,
+      "relative_error": 0.08064469960543824
+    },
+    {
+      "run": 26,
+      "revenue_units": 236720750772216.72,
+      "cost_units": 87962515847598.1,
+      "profit_units": 148758234924618.62,
+      "absolute_error_units": 12621625456953.375,
+      "relative_error": 0.07821066040775086
+    },
+    {
+      "run": 27,
+      "revenue_units": 241664268717304.78,
+      "cost_units": 87471037339628.69,
+      "profit_units": 154193231377676.1,
+      "absolute_error_units": 7186629003895.906,
+      "relative_error": 0.04453237837053271
+    },
+    {
+      "run": 28,
+      "revenue_units": 237710212883785.38,
+      "cost_units": 88359353024347.6,
+      "profit_units": 149350859859437.78,
+      "absolute_error_units": 12029000522134.219,
+      "relative_error": 0.0745384243962812
+    },
+    {
+      "run": 29,
+      "revenue_units": 234757274562687.3,
+      "cost_units": 87490806339718.33,
+      "profit_units": 147266468222969.0,
+      "absolute_error_units": 14113392158603.0,
+      "relative_error": 0.08745448239472273
+    },
+    {
+      "run": 30,
+      "revenue_units": 237052734591214.78,
+      "cost_units": 91520222313185.3,
+      "profit_units": 145532512278029.5,
+      "absolute_error_units": 15847348103542.5,
+      "relative_error": 0.098199044577635
+    },
+    {
+      "run": 31,
+      "revenue_units": 241971763043587.1,
+      "cost_units": 88247014575990.08,
+      "profit_units": 153724748467597.0,
+      "absolute_error_units": 7655111913975.0,
+      "relative_error": 0.047435360867675774
+    },
+    {
+      "run": 32,
+      "revenue_units": 232981531948598.25,
+      "cost_units": 87629403644331.95,
+      "profit_units": 145352128304266.3,
+      "absolute_error_units": 16027732077305.688,
+      "relative_error": 0.09931680470790578
+    },
+    {
+      "run": 33,
+      "revenue_units": 238008354602754.9,
+      "cost_units": 87992582563871.0,
+      "profit_units": 150015772038883.9,
+      "absolute_error_units": 11364088342688.094,
+      "relative_error": 0.07041825613071209
+    },
+    {
+      "run": 34,
+      "revenue_units": 234421379704380.44,
+      "cost_units": 90365450418957.75,
+      "profit_units": 144055929285422.7,
+      "absolute_error_units": 17323931096149.312,
+      "relative_error": 0.10734877979933818
+    },
+    {
+      "run": 35,
+      "revenue_units": 241267879518601.72,
+      "cost_units": 87828042082941.95,
+      "profit_units": 153439837435659.75,
+      "absolute_error_units": 7940022945912.25,
+      "relative_error": 0.049200829193547395
+    },
+    {
+      "run": 36,
+      "revenue_units": 237424988498024.97,
+      "cost_units": 89667971092390.0,
+      "profit_units": 147757017405634.97,
+      "absolute_error_units": 13622842975937.031,
+      "relative_error": 0.08441476491382953
+    },
+    {
+      "run": 37,
+      "revenue_units": 235334000533556.3,
+      "cost_units": 88493559734793.42,
+      "profit_units": 146840440798762.88,
+      "absolute_error_units": 14539419582809.125,
+      "relative_error": 0.09009438692307473
+    },
+    {
+      "run": 38,
+      "revenue_units": 235894968591054.56,
+      "cost_units": 87444059411711.9,
+      "profit_units": 148450909179342.66,
+      "absolute_error_units": 12928951202229.344,
+      "relative_error": 0.08011502285142455
+    },
+    {
+      "run": 39,
+      "revenue_units": 237883132899805.75,
+      "cost_units": 86633316256584.44,
+      "profit_units": 151249816643221.3,
+      "absolute_error_units": 10130043738350.688,
+      "relative_error": 0.0627714246027904
+    },
+    {
+      "run": 40,
+      "revenue_units": 249771885034115.44,
+      "cost_units": 86515414112481.25,
+      "profit_units": 163256470921634.2,
+      "absolute_error_units": 1876610540062.1875,
+      "relative_error": 0.011628529951786214
+    },
+    {
+      "run": 41,
+      "revenue_units": 239093519226630.8,
+      "cost_units": 89476495662755.56,
+      "profit_units": 149617023563875.25,
+      "absolute_error_units": 11762836817696.75,
+      "relative_error": 0.07288912501153676
+    },
+    {
+      "run": 42,
+      "revenue_units": 236484328200582.16,
+      "cost_units": 88591675082718.12,
+      "profit_units": 147892653117864.03,
+      "absolute_error_units": 13487207263707.969,
+      "relative_error": 0.08357429007447621
+    },
+    {
+      "run": 43,
+      "revenue_units": 238120903064403.0,
+      "cost_units": 90260145820379.03,
+      "profit_units": 147860757244023.97,
+      "absolute_error_units": 13519103137548.031,
+      "relative_error": 0.08377193477292028
+    },
+    {
+      "run": 44,
+      "revenue_units": 236284821052154.6,
+      "cost_units": 88346818707849.12,
+      "profit_units": 147938002344305.47,
+      "absolute_error_units": 13441858037266.531,
+      "relative_error": 0.08329328086840668
+    },
+    {
+      "run": 45,
+      "revenue_units": 239351005742626.56,
+      "cost_units": 88793628704402.22,
+      "profit_units": 150557377038224.34,
+      "absolute_error_units": 10822483343347.656,
+      "relative_error": 0.06706216821453811
+    },
+    {
+      "run": 46,
+      "revenue_units": 237859309779483.72,
+      "cost_units": 89719283487281.34,
+      "profit_units": 148140026292202.38,
+      "absolute_error_units": 13239834089369.625,
+      "relative_error": 0.08204142733836127
+    },
+    {
+      "run": 47,
+      "revenue_units": 236915149166363.0,
+      "cost_units": 91049545530238.0,
+      "profit_units": 145865603636125.0,
+      "absolute_error_units": 15514256745447.0,
+      "relative_error": 0.0961350239662159
+    },
+    {
+      "run": 48,
+      "revenue_units": 236871030321542.72,
+      "cost_units": 88391406585537.2,
+      "profit_units": 148479623736005.5,
+      "absolute_error_units": 12900236645566.5,
+      "relative_error": 0.07993709137599167
+    },
+    {
+      "run": 49,
+      "revenue_units": 237038966850139.94,
+      "cost_units": 87215284400365.25,
+      "profit_units": 149823682449774.7,
+      "absolute_error_units": 11556177931797.312,
+      "relative_error": 0.07160855080970757
+    },
+    {
+      "run": 50,
+      "revenue_units": 229973443781608.2,
+      "cost_units": 88238788010472.58,
+      "profit_units": 141734655771135.62,
+      "absolute_error_units": 19645204610436.375,
+      "relative_error": 0.12173269058472717
+    },
+    {
+      "run": 51,
+      "revenue_units": 235592364570022.66,
+      "cost_units": 84776328657331.92,
+      "profit_units": 150816035912690.75,
+      "absolute_error_units": 10563824468881.25,
+      "relative_error": 0.06545937295957369
+    },
+    {
+      "run": 52,
+      "revenue_units": 238602483131047.03,
+      "cost_units": 89014065193349.7,
+      "profit_units": 149588417937697.3,
+      "absolute_error_units": 11791442443874.688,
+      "relative_error": 0.07306638149267575
+    },
+    {
+      "run": 53,
+      "revenue_units": 237255718710313.1,
+      "cost_units": 90217229121831.28,
+      "profit_units": 147038489588481.8,
+      "absolute_error_units": 14341370793090.188,
+      "relative_error": 0.08886716569949289
+    },
+    {
+      "run": 54,
+      "revenue_units": 2.084814658133179e+17,
+      "cost_units": 86863378222436.83,
+      "profit_units": 2.0839460243509546e+17,
+      "absolute_error_units": 2.082332225747139e+17,
+      "relative_error": 1290.3296736182583
+    },
+    {
+      "run": 55,
+      "revenue_units": 234012787208975.38,
+      "cost_units": 92656330926606.7,
+      "profit_units": 141356456282368.7,
+      "absolute_error_units": 20023404099203.312,
+      "relative_error": 0.12407622643779279
+    },
+    {
+      "run": 56,
+      "revenue_units": 236744579274300.22,
+      "cost_units": 87682037172382.22,
+      "profit_units": 149062542101918.0,
+      "absolute_error_units": 12317318279654.0,
+      "relative_error": 0.0763250027018893
+    },
+    {
+      "run": 57,
+      "revenue_units": 237037905973832.1,
+      "cost_units": 86469863713551.53,
+      "profit_units": 150568042260280.56,
+      "absolute_error_units": 10811818121291.438,
+      "relative_error": 0.06699608052533698
+    },
+    {
+      "run": 58,
+      "revenue_units": 237347536300792.56,
+      "cost_units": 88314276529575.0,
+      "profit_units": 149033259771217.56,
+      "absolute_error_units": 12346600610354.438,
+      "relative_error": 0.07650645242325602
+    },
+    {
+      "run": 59,
+      "revenue_units": 236167630234249.88,
+      "cost_units": 87754837219797.48,
+      "profit_units": 148412793014452.38,
+      "absolute_error_units": 12967067367119.625,
+      "relative_error": 0.08035121195705494
+    },
+    {
+      "run": 60,
+      "revenue_units": 237289804968514.53,
+      "cost_units": 85902209198859.25,
+      "profit_units": 151387595769655.28,
+      "absolute_error_units": 9992264611916.719,
+      "relative_error": 0.06191766796854744
+    },
+    {
+      "run": 61,
+      "revenue_units": 240082336112335.38,
+      "cost_units": 87355357967172.7,
+      "profit_units": 152726978145162.7,
+      "absolute_error_units": 8652882236409.3125,
+      "relative_error": 0.05361810461324074
+    },
+    {
+      "run": 62,
+      "revenue_units": 3636322093442116.0,
+      "cost_units": 86730403008650.45,
+      "profit_units": 3549591690433465.5,
+      "absolute_error_units": 3388211830051893.5,
+      "relative_error": 20.99525815700107
+    },
+    {
+      "run": 63,
+      "revenue_units": 239705973351731.6,
+      "cost_units": 82644652029956.3,
+      "profit_units": 157061321321775.3,
+      "absolute_error_units": 4318539059796.6875,
+      "relative_error": 0.026760086726966968
+    },
+    {
+      "run": 64,
+      "revenue_units": 236597050503691.7,
+      "cost_units": 87973611864421.58,
+      "profit_units": 148623438639270.12,
+      "absolute_error_units": 12756421742301.875,
+      "relative_error": 0.0790459336880089
+    },
+    {
+      "run": 65,
+      "revenue_units": 244881144614778.0,
+      "cost_units": 86097635766315.86,
+      "profit_units": 158783508848462.12,
+      "absolute_error_units": 2596351533109.875,
+      "relative_error": 0.016088448254763472
+    },
+    {
+      "run": 66,
+      "revenue_units": 238281623421303.06,
+      "cost_units": 88510287563675.31,
+      "profit_units": 149771335857627.75,
+      "absolute_error_units": 11608524523944.25,
+      "relative_error": 0.07193291961274884
+    },
+    {
+      "run": 67,
+      "revenue_units": 240577395558385.12,
+      "cost_units": 88098791563784.84,
+      "profit_units": 152478603994600.28,
+      "absolute_error_units": 8901256386971.719,
+      "relative_error": 0.05515716995866329
+    },
+    {
+      "run": 68,
+      "revenue_units": 237711388219039.88,
+      "cost_units": 89433959996360.36,
+      "profit_units": 148277428222679.5,
+      "absolute_error_units": 13102432158892.5,
+      "relative_error": 0.08119000802152553
+    },
+    {
+      "run": 69,
+      "revenue_units": 239416834864910.94,
+      "cost_units": 89330084124660.9,
+      "profit_units": 150086750740250.03,
+      "absolute_error_units": 11293109641321.969,
+      "relative_error": 0.06997843234354124
+    },
+    {
+      "run": 70,
+      "revenue_units": 235638039081588.3,
+      "cost_units": 89515294535825.25,
+      "profit_units": 146122744545763.06,
+      "absolute_error_units": 15257115835808.938,
+      "relative_error": 0.0945416348715044
+    },
+    {
+      "run": 71,
+      "revenue_units": 236151292407552.03,
+      "cost_units": 88145894331280.16,
+      "profit_units": 148005398076271.88,
+      "absolute_error_units": 13374462305300.125,
+      "relative_error": 0.08287565916637364
+    },
+    {
+      "run": 72,
+      "revenue_units": 240253797627227.25,
+      "cost_units": 91960971238221.12,
+      "profit_units": 148292826389006.12,
+      "absolute_error_units": 13087033992565.875,
+      "relative_error": 0.08109459235881385
+    },
+    {
+      "run": 73,
+      "revenue_units": 239167905549963.12,
+      "cost_units": 88677219660639.19,
+      "profit_units": 150490685889323.94,
+      "absolute_error_units": 10889174492248.062,
+      "relative_error": 0.06747542392527377
+    },
+    {
+      "run": 74,
+      "revenue_units": 240535600418915.5,
+      "cost_units": 88321272190900.61,
+      "profit_units": 152214328228014.88,
+      "absolute_error_units": 9165532153557.125,
+      "relative_error": 0.05679477062308662
+    },
+    {
+      "run": 75,
+      "revenue_units": 243142147577933.0,
+      "cost_units": 88350940011313.48,
+      "profit_units": 154791207566619.5,
+      "absolute_error_units": 6588652814952.5,
+      "relative_error": 0.04082698299139723
+    },
+    {
+      "run": 76,
+      "revenue_units": 235803003138276.88,
+      "cost_units": 88211872500782.0,
+      "profit_units": 147591130637494.88,
+      "absolute_error_units": 13788729744077.125,
+      "relative_error": 0.08544269223851468
+    },
+    {
+      "run": 77,
+      "revenue_units": 237504041543275.0,
+      "cost_units": 88450757831829.53,
+      "profit_units": 149053283711445.47,
+      "absolute_error_units": 12326576670126.531,
+      "relative_error": 0.07638237287466451
+    },
+    {
+      "run": 78,
+      "revenue_units": 235990566686609.1,
+      "cost_units": 88936587038930.4,
+      "profit_units": 147053979647678.7,
+      "absolute_error_units": 14325880733893.312,
+      "relative_error": 0.0887711806170901
+    },
+    {
+      "run": 79,
+      "revenue_units": 228697529554526.84,
+      "cost_units": 86913272783067.17,
+      "profit_units": 141784256771459.7,
+      "absolute_error_units": 19595603610112.312,
+      "relative_error": 0.12142533500636203
+    },
+    {
+      "run": 80,
+      "revenue_units": 237588110019297.06,
+      "cost_units": 87207579180725.75,
+      "profit_units": 150380530838571.3,
+      "absolute_error_units": 10999329543000.688,
+      "relative_error": 0.06815800631499805
+    },
+    {
+      "run": 81,
+      "revenue_units": 242097861091420.97,
+      "cost_units": 91013892158313.11,
+      "profit_units": 151083968933107.88,
+      "absolute_error_units": 10295891448464.125,
+      "relative_error": 0.0637991099020669
+    },
+    {
+      "run": 82,
+      "revenue_units": 243061793828110.88,
+      "cost_units": 89109719457402.06,
+      "profit_units": 153952074370708.8,
+      "absolute_error_units": 7427786010863.1875,
+      "relative_error": 0.04602672225208696
+    },
+    {
+      "run": 83,
+      "revenue_units": 233483754524184.8,
+      "cost_units": 87671631678064.86,
+      "profit_units": 145812122846119.94,
+      "absolute_error_units": 15567737535452.062,
+      "relative_error": 0.09646642089442374
+    },
+    {
+      "run": 84,
+      "revenue_units": 241335803474385.75,
+      "cost_units": 87951527627305.88,
+      "profit_units": 153384275847079.88,
+      "absolute_error_units": 7995584534492.125,
+      "relative_error": 0.04954511991513126
+    },
+    {
+      "run": 85,
+      "revenue_units": 236325157430495.38,
+      "cost_units": 88258642186046.81,
+      "profit_units": 148066515244448.56,
+      "absolute_error_units": 13313345137123.438,
+      "relative_error": 0.08249694296205805
+    },
+    {
+      "run": 86,
+      "revenue_units": 240440959416923.2,
+      "cost_units": 87706900186711.33,
+      "profit_units": 152734059230211.88,
+      "absolute_error_units": 8645801151360.125,
+      "relative_error": 0.05357422624432628
+    },
+    {
+      "run": 87,
+      "revenue_units": 231596374331265.22,
+      "cost_units": 89002966304560.6,
+      "profit_units": 142593408026704.62,
+      "absolute_error_units": 18786452354867.375,
+      "relative_error": 0.11641138064221924
+    },
+    {
+      "run": 88,
+      "revenue_units": 237261943967241.78,
+      "cost_units": 87536266718478.61,
+      "profit_units": 149725677248763.2,
+      "absolute_error_units": 11654183132808.812,
+      "relative_error": 0.0722158459255899
+    },
+    {
+      "run": 89,
+      "revenue_units": 233403963373681.6,
+      "cost_units": 89152235913346.3,
+      "profit_units": 144251727460335.3,
+      "absolute_error_units": 17128132921236.688,
+      "relative_error": 0.10613550464561285
+    },
+    {
+      "run": 90,
+      "revenue_units": 238869437248269.5,
+      "cost_units": 90700357970349.8,
+      "profit_units": 148169079277919.7,
+      "absolute_error_units": 13210781103652.312,
+      "relative_error": 0.08186139876696073
+    },
+    {
+      "run": 91,
+      "revenue_units": 237191496732094.72,
+      "cost_units": 89471480951116.84,
+      "profit_units": 147720015780977.88,
+      "absolute_error_units": 13659844600594.125,
+      "relative_error": 0.08464404770394723
+    },
+    {
+      "run": 92,
+      "revenue_units": 243052106831259.7,
+      "cost_units": 91062718541578.45,
+      "profit_units": 151989388289681.25,
+      "absolute_error_units": 9390472091890.75,
+      "relative_error": 0.05818862446458685
+    },
+    {
+      "run": 93,
+      "revenue_units": 234951910799551.62,
+      "cost_units": 87985582909328.47,
+      "profit_units": 146966327890223.16,
+      "absolute_error_units": 14413532491348.844,
+      "relative_error": 0.08931431999797869
+    },
+    {
+      "run": 94,
+      "revenue_units": 236743946462614.47,
+      "cost_units": 89888178028824.38,
+      "profit_units": 146855768433790.1,
+      "absolute_error_units": 14524091947781.906,
+      "relative_error": 0.08999940831179709
+    },
+    {
+      "run": 95,
+      "revenue_units": 242063639481924.9,
+      "cost_units": 89243143890193.78,
+      "profit_units": 152820495591731.12,
+      "absolute_error_units": 8559364789840.875,
+      "relative_error": 0.05303861813737367
+    },
+    {
+      "run": 96,
+      "revenue_units": 239075877325724.6,
+      "cost_units": 87953943012352.22,
+      "profit_units": 151121934313372.38,
+      "absolute_error_units": 10257926068199.625,
+      "relative_error": 0.0635638551424288
+    },
+    {
+      "run": 97,
+      "revenue_units": 236610579555601.12,
+      "cost_units": 86188530869910.48,
+      "profit_units": 150422048685690.62,
+      "absolute_error_units": 10957811695881.375,
+      "relative_error": 0.06790073848107413
+    },
+    {
+      "run": 98,
+      "revenue_units": 258782621969527.03,
+      "cost_units": 86537942069856.8,
+      "profit_units": 172244679899670.25,
+      "absolute_error_units": 10864819518098.25,
+      "relative_error": 0.06732450686479158
+    },
+    {
+      "run": 99,
+      "revenue_units": 239329512946487.6,
+      "cost_units": 86937871238714.95,
+      "profit_units": 152391641707772.62,
+      "absolute_error_units": 8988218673799.375,
+      "relative_error": 0.05569603699338521
+    },
+    {
+      "run": 100,
+      "revenue_units": 237298113849949.16,
+      "cost_units": 88719701217610.5,
+      "profit_units": 148578412632338.66,
+      "absolute_error_units": 12801447749233.344,
+      "relative_error": 0.079324940044967
+    },
+    {
+      "run": 101,
+      "revenue_units": 235021276548564.4,
+      "cost_units": 86773205421067.12,
+      "profit_units": 148248071127497.28,
+      "absolute_error_units": 13131789254074.719,
+      "relative_error": 0.0813719210254952
+    },
+    {
+      "run": 102,
+      "revenue_units": 238655630940455.0,
+      "cost_units": 89407790275838.05,
+      "profit_units": 149247840664616.94,
+      "absolute_error_units": 12132019716955.062,
+      "relative_error": 0.07517678902602658
+    },
+    {
+      "run": 103,
+      "revenue_units": 238378093039619.03,
+      "cost_units": 87022973912310.2,
+      "profit_units": 151355119127308.8,
+      "absolute_error_units": 10024741254263.188,
+      "relative_error": 0.06211891143393203
+    },
+    {
+      "run": 104,
+      "revenue_units": 237534520574028.12,
+      "cost_units": 85722793534821.27,
+      "profit_units": 151811727039206.88,
+      "absolute_error_units": 9568133342365.125,
+      "relative_error": 0.05928951307642668
+    },
+    {
+      "run": 105,
+      "revenue_units": 237525165064714.28,
+      "cost_units": 90914572748339.52,
+      "profit_units": 146610592316374.75,
+      "absolute_error_units": 14769268065197.25,
+      "relative_error": 0.09151865685269707
+    },
+    {
+      "run": 106,
+      "revenue_units": 243156601529211.5,
+      "cost_units": 89233238009033.2,
+      "profit_units": 153923363520178.3,
+      "absolute_error_units": 7456496861393.6875,
+      "relative_error": 0.046204630762248115
+    },
+    {
+      "run": 107,
+      "revenue_units": 242699560713754.5,
+      "cost_units": 85031029908579.16,
+      "profit_units": 157668530805175.34,
+      "absolute_error_units": 3711329576396.6562,
+      "relative_error": 0.022997476684026515
+    },
+    {
+      "run": 108,
+      "revenue_units": 238980607297389.38,
+      "cost_units": 89883576218009.33,
+      "profit_units": 149097031079380.06,
+      "absolute_error_units": 12282829302191.938,
+      "relative_error": 0.07611128968106677
+    },
+    {
+      "run": 109,
+      "revenue_units": 237540265830518.38,
+      "cost_units": 90054549758671.34,
+      "profit_units": 147485716071847.03,
+      "absolute_error_units": 13894144309724.969,
+      "relative_error": 0.0860958999274952
+    },
+    {
+      "run": 110,
+      "revenue_units": 234910596449086.1,
+      "cost_units": 90360277206914.0,
+      "profit_units": 144550319242172.1,
+      "absolute_error_units": 16829541139399.906,
+      "relative_error": 0.10428526273109649
+    },
+    {
+      "run": 111,
+      "revenue_units": 239399201697641.44,
+      "cost_units": 86824366488572.89,
+      "profit_units": 152574835209068.56,
+      "absolute_error_units": 8805025172503.438,
+      "relative_error": 0.054560867456971016
+    },
+    {
+      "run": 112,
+      "revenue_units": 236354393630826.4,
+      "cost_units": 88236793758667.23,
+      "profit_units": 148117599872159.2,
+      "absolute_error_units": 13262260509412.812,
+      "relative_error": 0.08218039399746087
+    },
+    {
+      "run": 113,
+      "revenue_units": 235789576350392.25,
+      "cost_units": 89277304416922.64,
+      "profit_units": 146512271933469.62,
+      "absolute_error_units": 14867588448102.375,
+      "relative_error": 0.09212790501211827
+    },
+    {
+      "run": 114,
+      "revenue_units": 233465023758039.53,
+      "cost_units": 89322640352149.75,
+      "profit_units": 144142383405889.78,
+      "absolute_error_units": 17237476975682.219,
+      "relative_error": 0.10681306164799836
+    },
+    {
+      "run": 115,
+      "revenue_units": 238827346294369.28,
+      "cost_units": 85343912918949.81,
+      "profit_units": 153483433375419.47,
+      "absolute_error_units": 7896427006152.531,
+      "relative_error": 0.04893068433373255
+    },
+    {
+      "run": 116,
+      "revenue_units": 239575114350631.4,
+      "cost_units": 89609355770220.27,
+      "profit_units": 149965758580411.12,
+      "absolute_error_units": 11414101801160.875,
+      "relative_error": 0.07072816753077482
+    },
+    {
+      "run": 117,
+      "revenue_units": 239008013277544.44,
+      "cost_units": 90871395128763.05,
+      "profit_units": 148136618148781.38,
+      "absolute_error_units": 13243242232790.625,
+      "relative_error": 0.082062546103819
+    },
+    {
+      "run": 118,
+      "revenue_units": 236609210159339.7,
+      "cost_units": 89127752207762.64,
+      "profit_units": 147481457951577.06,
+      "absolute_error_units": 13898402429994.938,
+      "relative_error": 0.08612228562556123
+    },
+    {
+      "run": 119,
+      "revenue_units": 248383994782177.9,
+      "cost_units": 84891606849726.72,
+      "profit_units": 163492387932451.2,
+      "absolute_error_units": 2112527550879.1875,
+      "relative_error": 0.013090403882394346
+    },
+    {
+      "run": 120,
+      "revenue_units": 237661258806774.9,
+      "cost_units": 88048501607890.14,
+      "profit_units": 149612757198884.75,
+      "absolute_error_units": 11767103182687.25,
+      "relative_error": 0.07291556179850889
+    },
+    {
+      "run": 121,
+      "revenue_units": 239419756384821.1,
+      "cost_units": 90316024271866.61,
+      "profit_units": 149103732112954.5,
+      "absolute_error_units": 12276128268617.5,
+      "relative_error": 0.07606976632394778
+    },
+    {
+      "run": 122,
+      "revenue_units": 237756532355341.44,
+      "cost_units": 85190376054961.31,
+      "profit_units": 152566156300380.12,
+      "absolute_error_units": 8813704081191.875,
+      "relative_error": 0.05461464683605782
+    },
+    {
+      "run": 123,
+      "revenue_units": 233192483961486.03,
+      "cost_units": 89543180079107.92,
+      "profit_units": 143649303882378.12,
+      "absolute_error_units": 17730556499193.875,
+      "relative_error": 0.10986845853795602
+    },
+    {
+      "run": 124,
+      "revenue_units": 239145777845647.44,
+      "cost_units": 90154805005060.27,
+      "profit_units": 148990972840587.2,
+      "absolute_error_units": 12388887540984.812,
+      "relative_error": 0.07676848592936013
+    },
+    {
+      "run": 125,
+      "revenue_units": 238254096980066.2,
+      "cost_units": 87213267952412.38,
+      "profit_units": 151040829027653.8,
+      "absolute_error_units": 10339031353918.188,
+      "relative_error": 0.06406642891790978
+    },
+    {
+      "run": 126,
+      "revenue_units": 234927297853312.53,
+      "cost_units": 87754592594419.03,
+      "profit_units": 147172705258893.5,
+      "absolute_error_units": 14207155122678.5,
+      "relative_error": 0.08803549023457216
+    },
+    {
+      "run": 127,
+      "revenue_units": 243476169362482.38,
+      "cost_units": 90261316026857.94,
+      "profit_units": 153214853335624.44,
+      "absolute_error_units": 8165007045947.5625,
+      "relative_error": 0.05059495668568521
+    },
+    {
+      "run": 128,
+      "revenue_units": 235478670435636.72,
+      "cost_units": 89499065001081.83,
+      "profit_units": 145979605434554.88,
+      "absolute_error_units": 15400254947017.125,
+      "relative_error": 0.0954286049734102
+    },
+    {
+      "run": 129,
+      "revenue_units": 249162615060402.3,
+      "cost_units": 92670150967118.31,
+      "profit_units": 156492464093284.0,
+      "absolute_error_units": 4887396288288.0,
+      "relative_error": 0.03028504471829431
+    },
+    {
+      "run": 130,
+      "revenue_units": 235478380965859.9,
+      "cost_units": 88754261013335.97,
+      "profit_units": 146724119952523.94,
+      "absolute_error_units": 14655740429048.062,
+      "relative_error": 0.09081517603494968
+    },
+    {
+      "run": 131,
+      "revenue_units": 233978290358807.2,
+      "cost_units": 88736391778646.34,
+      "profit_units": 145241898580160.84,
+      "absolute_error_units": 16137961801411.156,
+      "relative_error": 0.09999984981554708
+    },
+    {
+      "run": 132,
+      "revenue_units": 236812075071783.72,
+      "cost_units": 89909691764999.28,
+      "profit_units": 146902383306784.44,
+      "absolute_error_units": 14477477074787.562,
+      "relative_error": 0.0897105564508268
+    },
+    {
+      "run": 133,
+      "revenue_units": 237206319835985.03,
+      "cost_units": 88714108888447.9,
+      "profit_units": 148492210947537.12,
+      "absolute_error_units": 12887649434034.875,
+      "relative_error": 0.0798590939635397
+    },
+    {
+      "run": 134,
+      "revenue_units": 238865665017575.16,
+      "cost_units": 86967503782624.62,
+      "profit_units": 151898161234950.53,
+      "absolute_error_units": 9481699146621.469,
+      "relative_error": 0.05875391838983265
+    },
+    {
+      "run": 135,
+      "revenue_units": 241944697953742.6,
+      "cost_units": 85018336070967.1,
+      "profit_units": 156926361882775.5,
+      "absolute_error_units": 4453498498796.5,
+      "relative_error": 0.027596370998627075
+    },
+    {
+      "run": 136,
+      "revenue_units": 246865912929295.72,
+      "cost_units": 89435222794793.64,
+      "profit_units": 157430690134502.06,
+      "absolute_error_units": 3949170247069.9375,
+      "relative_error": 0.024471270688500944
+    },
+    {
+      "run": 137,
+      "revenue_units": 236803925812286.06,
+      "cost_units": 91019181011668.92,
+      "profit_units": 145784744800617.12,
+      "absolute_error_units": 15595115580954.875,
+      "relative_error": 0.09663607059816048
+    },
+    {
+      "run": 138,
+      "revenue_units": 236866978016212.03,
+      "cost_units": 88328222103217.72,
+      "profit_units": 148538755912994.3,
+      "absolute_error_units": 12841104468577.688,
+      "relative_error": 0.0795706752888232
+    },
+    {
+      "run": 139,
+      "revenue_units": 237276915222103.25,
+      "cost_units": 87314498870313.97,
+      "profit_units": 149962416351789.28,
+      "absolute_error_units": 11417444029782.719,
+      "relative_error": 0.07074887785121965
+    },
+    {
+      "run": 140,
+      "revenue_units": 239464478496567.94,
+      "cost_units": 87879745993449.34,
+      "profit_units": 151584732503118.6,
+      "absolute_error_units": 9795127878453.406,
+      "relative_error": 0.06069609835634679
+    },
+    {
+      "run": 141,
+      "revenue_units": 238551256724994.5,
+      "cost_units": 89223537217766.33,
+      "profit_units": 149327719507228.2,
+      "absolute_error_units": 12052140874343.812,
+      "relative_error": 0.07468181497894051
+    },
+    {
+      "run": 142,
+      "revenue_units": 244718277052800.75,
+      "cost_units": 92690668184016.61,
+      "profit_units": 152027608868784.12,
+      "absolute_error_units": 9352251512787.875,
+      "relative_error": 0.05795178835001527
+    },
+    {
+      "run": 143,
+      "revenue_units": 231926857749012.22,
+      "cost_units": 89236437344733.62,
+      "profit_units": 142690420404278.6,
+      "absolute_error_units": 18689439977293.406,
+      "relative_error": 0.11581023761641299
+    },
+    {
+      "run": 144,
+      "revenue_units": 238572704545972.9,
+      "cost_units": 89660709776229.78,
+      "profit_units": 148911994769743.12,
+      "absolute_error_units": 12467865611828.875,
+      "relative_error": 0.07725787829007555
+    },
+    {
+      "run": 145,
+      "revenue_units": 245921923496762.97,
+      "cost_units": 89747785059584.58,
+      "profit_units": 156174138437178.38,
+      "absolute_error_units": 5205721944393.625,
+      "relative_error": 0.032257568770260675
+    },
+    {
+      "run": 146,
+      "revenue_units": 235950125888568.78,
+      "cost_units": 88802753237929.14,
+      "profit_units": 147147372650639.62,
+      "absolute_error_units": 14232487730932.375,
+      "relative_error": 0.08819246526351306
+    },
+    {
+      "run": 147,
+      "revenue_units": 242675519064283.22,
+      "cost_units": 87705941961544.86,
+      "profit_units": 154969577102738.38,
+      "absolute_error_units": 6410283278833.625,
+      "relative_error": 0.03972170544500989
+    },
+    {
+      "run": 148,
+      "revenue_units": 240393439431165.2,
+      "cost_units": 91671657066925.58,
+      "profit_units": 148721782364239.62,
+      "absolute_error_units": 12658078017332.375,
+      "relative_error": 0.07843654088808348
+    },
+    {
+      "run": 149,
+      "revenue_units": 237044349119697.6,
+      "cost_units": 87783887108161.16,
+      "profit_units": 149260462011536.44,
+      "absolute_error_units": 12119398370035.562,
+      "relative_error": 0.07509858009159288
+    },
+    {
+      "run": 150,
+      "revenue_units": 238409284790046.5,
+      "cost_units": 89454046936167.64,
+      "profit_units": 148955237853878.88,
+      "absolute_error_units": 12424622527693.125,
+      "relative_error": 0.07698991992133299
+    },
+    {
+      "run": 151,
+      "revenue_units": 239730126830815.7,
+      "cost_units": 88478201631148.92,
+      "profit_units": 151251925199666.75,
+      "absolute_error_units": 10127935181905.25,
+      "relative_error": 0.06275835880610144
+    },
+    {
+      "run": 152,
+      "revenue_units": 239679822857320.5,
+      "cost_units": 88205657660846.98,
+      "profit_units": 151474165196473.5,
+      "absolute_error_units": 9905695185098.5,
+      "relative_error": 0.06138123531447567
+    },
+    {
+      "run": 153,
+      "revenue_units": 231528940134270.47,
+      "cost_units": 89419110067442.6,
+      "profit_units": 142109830066827.88,
+      "absolute_error_units": 19270030314744.125,
+      "relative_error": 0.11940790052229203
+    },
+    {
+      "run": 154,
+      "revenue_units": 235991955245547.2,
+      "cost_units": 88081966109684.55,
+      "profit_units": 147909989135862.62,
+      "absolute_error_units": 13469871245709.375,
+      "relative_error": 0.08346686639745973
+    },
+    {
+      "run": 155,
+      "revenue_units": 238232653869929.06,
+      "cost_units": 87287708747615.34,
+      "profit_units": 150944945122313.72,
+      "absolute_error_units": 10434915259258.281,
+      "relative_error": 0.0646605792977241
+    },
+    {
+      "run": 156,
+      "revenue_units": 238466330641794.0,
+      "cost_units": 87487051287272.88,
+      "profit_units": 150979279354521.12,
+      "absolute_error_units": 10400581027050.875,
+      "relative_error": 0.06444782516516863
+    },
+    {
+      "run": 157,
+      "revenue_units": 236027589130278.34,
+      "cost_units": 88644419143944.11,
+      "profit_units": 147383169986334.25,
+      "absolute_error_units": 13996690395237.75,
+      "relative_error": 0.0867313329069904
+    },
+    {
+      "run": 158,
+      "revenue_units": 239505335770310.28,
+      "cost_units": 87704157030422.69,
+      "profit_units": 151801178739887.6,
+      "absolute_error_units": 9578681641684.406,
+      "relative_error": 0.05935487624686406
+    },
+    {
+      "run": 159,
+      "revenue_units": 237775410638335.0,
+      "cost_units": 88646278045157.44,
+      "profit_units": 149129132593177.56,
+      "absolute_error_units": 12250727788394.438,
+      "relative_error": 0.0759123707222723
+    },
+    {
+      "run": 160,
+      "revenue_units": 236147874560909.12,
+      "cost_units": 87458693113881.77,
+      "profit_units": 148689181447027.38,
+      "absolute_error_units": 12690678934544.625,
+      "relative_error": 0.07863855443013988
+    },
+    {
+      "run": 161,
+      "revenue_units": 239127535957503.28,
+      "cost_units": 91332782681108.83,
+      "profit_units": 147794753276394.44,
+      "absolute_error_units": 13585107105177.562,
+      "relative_error": 0.08418093232362747
+    },
+    {
+      "run": 162,
+      "revenue_units": 240089884731210.9,
+      "cost_units": 88299485045074.03,
+      "profit_units": 151790399686136.88,
+      "absolute_error_units": 9589460695435.125,
+      "relative_error": 0.05942166930099877
+    },
+    {
+      "run": 163,
+      "revenue_units": 233523374210891.9,
+      "cost_units": 87986694504785.88,
+      "profit_units": 145536679706106.03,
+      "absolute_error_units": 15843180675465.969,
+      "relative_error": 0.09817322085919405
+    },
+    {
+      "run": 164,
+      "revenue_units": 234714117092659.72,
+      "cost_units": 86057463954750.17,
+      "profit_units": 148656653137909.56,
+      "absolute_error_units": 12723207243662.438,
+      "relative_error": 0.07884011805177707
+    },
+    {
+      "run": 165,
+      "revenue_units": 239091600586483.6,
+      "cost_units": 88170549992071.64,
+      "profit_units": 150921050594411.94,
+      "absolute_error_units": 10458809787160.062,
+      "relative_error": 0.06480864317536834
+    },
+    {
+      "run": 166,
+      "revenue_units": 232713264345462.25,
+      "cost_units": 88721159294625.16,
+      "profit_units": 143992105050837.1,
+      "absolute_error_units": 17387755330734.906,
+      "relative_error": 0.10774427050328776
+    },
+    {
+      "run": 167,
+      "revenue_units": 237956597376305.03,
+      "cost_units": 88221457517007.0,
+      "profit_units": 149735139859298.03,
+      "absolute_error_units": 11644720522273.969,
+      "relative_error": 0.07215721029092972
+    },
+    {
+      "run": 168,
+      "revenue_units": 237777424746896.56,
+      "cost_units": 87901748177601.72,
+      "profit_units": 149875676569294.84,
+      "absolute_error_units": 11504183812277.156,
+      "relative_error": 0.07128636612447349
+    },
+    {
+      "run": 169,
+      "revenue_units": 241410121790824.25,
+      "cost_units": 89754223120720.55,
+      "profit_units": 151655898670103.7,
+      "absolute_error_units": 9723961711468.312,
+      "relative_error": 0.060255112927205715
+    },
+    {
+      "run": 170,
+      "revenue_units": 235795013360109.34,
+      "cost_units": 87345309723337.33,
+      "profit_units": 148449703636772.0,
+      "absolute_error_units": 12930156744800.0,
+      "relative_error": 0.08012249306838846
+    },
+    {
+      "run": 171,
+      "revenue_units": 236735021412615.75,
+      "cost_units": 88307231833124.36,
+      "profit_units": 148427789579491.38,
+      "absolute_error_units": 12952070802080.625,
+      "relative_error": 0.08025828484084886
+    },
+    {
+      "run": 172,
+      "revenue_units": 243255423197617.56,
+      "cost_units": 86618334449961.56,
+      "profit_units": 156637088747656.0,
+      "absolute_error_units": 4742771633916.0,
+      "relative_error": 0.02938886935892763
+    },
+    {
+      "run": 173,
+      "revenue_units": 233679439720155.38,
+      "cost_units": 87716252283922.47,
+      "profit_units": 145963187436232.9,
+      "absolute_error_units": 15416672945339.094,
+      "relative_error": 0.095530340086349
+    },
+    {
+      "run": 174,
+      "revenue_units": 231415929709639.78,
+      "cost_units": 88986921044568.38,
+      "profit_units": 142429008665071.4,
+      "absolute_error_units": 18950851716500.594,
+      "relative_error": 0.11743009116312629
+    },
+    {
+      "run": 175,
+      "revenue_units": 237191103873732.2,
+      "cost_units": 85403825616675.02,
+      "profit_units": 151787278257057.2,
+      "absolute_error_units": 9592582124514.812,
+      "relative_error": 0.059441011423815755
+    },
+    {
+      "run": 176,
+      "revenue_units": 242757262026596.1,
+      "cost_units": 87644255883022.19,
+      "profit_units": 155113006143573.9,
+      "absolute_error_units": 6266854237998.094,
+      "relative_error": 0.03883293877675028
+    },
+    {
+      "run": 177,
+      "revenue_units": 241547071509796.44,
+      "cost_units": 88854113398216.42,
+      "profit_units": 152692958111580.0,
+      "absolute_error_units": 8686902269992.0,
+      "relative_error": 0.05382891179514218
+    },
+    {
+      "run": 178,
+      "revenue_units": 237226488874851.2,
+      "cost_units": 90217026892986.48,
+      "profit_units": 147009461981864.7,
+      "absolute_error_units": 14370398399707.312,
+      "relative_error": 0.08904703700777443
+    },
+    {
+      "run": 179,
+      "revenue_units": 235371824487976.72,
+      "cost_units": 88193429343316.05,
+      "profit_units": 147178395144660.7,
+      "absolute_error_units": 14201465236911.312,
+      "relative_error": 0.08800023251558706
+    },
+    {
+      "run": 180,
+      "revenue_units": 238014482835752.94,
+      "cost_units": 88472934681465.39,
+      "profit_units": 149541548154287.56,
+      "absolute_error_units": 11838312227284.438,
+      "relative_error": 0.07335681292134924
+    },
+    {
+      "run": 181,
+      "revenue_units": 239347440718961.2,
+      "cost_units": 86017786137991.33,
+      "profit_units": 153329654580969.88,
+      "absolute_error_units": 8050205800602.125,
+      "relative_error": 0.049883583872039214
+    },
+    {
+      "run": 182,
+      "revenue_units": 238350031847928.0,
+      "cost_units": 88738104469914.88,
+      "profit_units": 149611927378013.12,
+      "absolute_error_units": 11767933003558.875,
+      "relative_error": 0.07292070383339269
+    },
+    {
+      "run": 183,
+      "revenue_units": 233792583335413.97,
+      "cost_units": 87934194826543.22,
+      "profit_units": 145858388508870.75,
+      "absolute_error_units": 15521471872701.25,
+      "relative_error": 0.09617973293570682
+    },
+    {
+      "run": 184,
+      "revenue_units": 251927409410962.78,
+      "cost_units": 86505858986028.39,
+      "profit_units": 165421550424934.38,
+      "absolute_error_units": 4041690043362.375,
+      "relative_error": 0.025044575164497394
+    },
+    {
+      "run": 185,
+      "revenue_units": 239964745979739.53,
+      "cost_units": 86852359168706.36,
+      "profit_units": 153112386811033.2,
+      "absolute_error_units": 8267473570538.8125,
+      "relative_error": 0.051229896661150395
+    },
+    {
+      "run": 186,
+      "revenue_units": 237594260744234.84,
+      "cost_units": 88047946886340.38,
+      "profit_units": 149546313857894.47,
+      "absolute_error_units": 11833546523677.531,
+      "relative_error": 0.073327281952642
+    },
+    {
+      "run": 187,
+      "revenue_units": 239789047147746.22,
+      "cost_units": 88315861281183.95,
+      "profit_units": 151473185866562.25,
+      "absolute_error_units": 9906674515009.75,
+      "relative_error": 0.06138730379110549
+    },
+    {
+      "run": 188,
+      "revenue_units": 233703211606351.75,
+      "cost_units": 90778082648794.11,
+      "profit_units": 142925128957557.62,
+      "absolute_error_units": 18454731424014.375,
+      "relative_error": 0.11435585196553885
+    },
+    {
+      "run": 189,
+      "revenue_units": 237305905114275.8,
+      "cost_units": 87552680147919.42,
+      "profit_units": 149753224966356.38,
+      "absolute_error_units": 11626635415215.625,
+      "relative_error": 0.07204514483855182
+    },
+    {
+      "run": 190,
+      "revenue_units": 239517707374771.0,
+      "cost_units": 88310087432881.45,
+      "profit_units": 151207619941889.56,
+      "absolute_error_units": 10172240439682.438,
+      "relative_error": 0.0630328989976249
+    },
+    {
+      "run": 191,
+      "revenue_units": 237859088281331.53,
+      "cost_units": 88308647450422.1,
+      "profit_units": 149550440830909.44,
+      "absolute_error_units": 11829419550662.562,
+      "relative_error": 0.07330170891642045
+    },
+    {
+      "run": 192,
+      "revenue_units": 240132356741669.03,
+      "cost_units": 88084796972840.56,
+      "profit_units": 152047559768828.47,
+      "absolute_error_units": 9332300612743.531,
+      "relative_error": 0.05782816139930921
+    },
+    {
+      "run": 193,
+      "revenue_units": 227326849582710.28,
+      "cost_units": 90651517304140.97,
+      "profit_units": 136675332278569.31,
+      "absolute_error_units": 24704528103002.688,
+      "relative_error": 0.1530830925531257
+    },
+    {
+      "run": 194,
+      "revenue_units": 239383266947624.66,
+      "cost_units": 88247189863393.86,
+      "profit_units": 151136077084230.8,
+      "absolute_error_units": 10243783297341.188,
+      "relative_error": 0.06347621861315557
+    },
+    {
+      "run": 195,
+      "revenue_units": 237028793635435.12,
+      "cost_units": 87552296072017.0,
+      "profit_units": 149476497563418.12,
+      "absolute_error_units": 11903362818153.875,
+      "relative_error": 0.07375990281568692
+    },
+    {
+      "run": 196,
+      "revenue_units": 238216451912729.4,
+      "cost_units": 89372043007804.69,
+      "profit_units": 148844408904924.72,
+      "absolute_error_units": 12535451476647.281,
+      "relative_error": 0.07767667816174853
+    },
+    {
+      "run": 197,
+      "revenue_units": 240056810813103.1,
+      "cost_units": 87666923249998.25,
+      "profit_units": 152389887563104.84,
+      "absolute_error_units": 8989972818467.156,
+      "relative_error": 0.055706906656202086
+    },
+    {
+      "run": 198,
+      "revenue_units": 238084064512228.6,
+      "cost_units": 85767567535890.17,
+      "profit_units": 152316496976338.44,
+      "absolute_error_units": 9063363405233.562,
+      "relative_error": 0.05616167583615353
+    },
+    {
+      "run": 199,
+      "revenue_units": 237163875798663.22,
+      "cost_units": 91290750609224.55,
+      "profit_units": 145873125189438.7,
+      "absolute_error_units": 15506735192133.312,
+      "relative_error": 0.09608841620923865
+    },
+    {
+      "run": 200,
+      "revenue_units": 240244907581887.28,
+      "cost_units": 87413824916210.48,
+      "profit_units": 152831082665676.8,
+      "absolute_error_units": 8548777715895.1875,
+      "relative_error": 0.05297301469763432
+    }
+  ],
+  "summary": {
+    "num_runs": 200,
+    "median_relative_error": 0.07599106852311005,
+    "mean_relative_error": 6.866193821300578
+  }
+}

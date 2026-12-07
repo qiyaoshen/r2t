@@ -1,0 +1,30 @@
+{
+  "scale": "0.01",
+  "rows": 60175,
+  "unique_keys": 60175,
+  "customers": 1000,
+  "negative_profit_rows": 644,
+  "nested_sql_profit": "1286477607.7839",
+  "details": {
+    "revenue": {
+      "sum": "2045134942.0939",
+      "max_line": 105000,
+      "gs_units": 110250000000000,
+      "candidates": 47,
+      "max_lp_error_units": 0.0,
+      "lp_seconds": 2.614077626785729
+    },
+    "cost": {
+      "sum": "758657334.3100",
+      "max_line": 50000,
+      "gs_units": 52500000000000,
+      "candidates": 46,
+      "max_lp_error_units": 0.0,
+      "lp_seconds": 2.5724478291231208
+    }
+  },
+  "epsilon": 0.8,
+  "beta": 0.1,
+  "synthetic_test_seed": 691009,
+  "noisy_profit_one_draw": 156787316.779809
+}

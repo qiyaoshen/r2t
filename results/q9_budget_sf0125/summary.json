@@ -1,0 +1,90 @@
+{
+  "scale_factor": "0.125",
+  "beta": 0.1,
+  "money_scale": 10000,
+  "true_profit_units": 161379860381572,
+  "candidate_report": "../q9_sf0125_validated_candidates_20261202.json",
+  "total_runs": 1600,
+  "budgets": [
+    {
+      "epsilon": 0.1,
+      "seed": 69101001,
+      "report": "epsilon_0.1.json",
+      "runs": 200,
+      "median_relative_error": 0.756671017335131,
+      "mean_relative_error": 81.22174887275648,
+      "max_relative_error": 14489.309907255132,
+      "max_error_run": 58
+    },
+    {
+      "epsilon": 0.2,
+      "seed": 69101002,
+      "report": "epsilon_0.2.json",
+      "runs": 200,
+      "median_relative_error": 0.47698193971288927,
+      "mean_relative_error": 1.3722482644427034,
+      "max_relative_error": 130.04999629716633,
+      "max_error_run": 194
+    },
+    {
+      "epsilon": 0.4,
+      "seed": 69101004,
+      "report": "epsilon_0.4.json",
+      "runs": 200,
+      "median_relative_error": 0.24097993053463806,
+      "mean_relative_error": 0.528330934222081,
+      "max_relative_error": 32.735101331081744,
+      "max_error_run": 171
+    },
+    {
+      "epsilon": 0.8,
+      "seed": 691009,
+      "report": "../q9_sf0125_epsilon08_runs200_seed691009.json",
+      "runs": 200,
+      "median_relative_error": 0.12358449471818603,
+      "mean_relative_error": 9.98610901535235,
+      "max_relative_error": 1972.9250084436133,
+      "max_error_run": 190
+    },
+    {
+      "epsilon": 1.6,
+      "seed": 69101016,
+      "report": "epsilon_1.6.json",
+      "runs": 200,
+      "median_relative_error": 0.07599106852311005,
+      "mean_relative_error": 6.866193821300578,
+      "max_relative_error": 1290.3296736182583,
+      "max_error_run": 54
+    },
+    {
+      "epsilon": 3.2,
+      "seed": 69101032,
+      "report": "epsilon_3.2.json",
+      "runs": 200,
+      "median_relative_error": 0.050773339955289064,
+      "mean_relative_error": 0.12805169318479234,
+      "max_relative_error": 15.230997965402505,
+      "max_error_run": 17
+    },
+    {
+      "epsilon": 6.4,
+      "seed": 69101064,
+      "report": "epsilon_6.4.json",
+      "runs": 200,
+      "median_relative_error": 0.03358523855168038,
+      "mean_relative_error": 0.36366155254866567,
+      "max_relative_error": 58.4745410595085,
+      "max_error_run": 130
+    },
+    {
+      "epsilon": 10.0,
+      "seed": 69101100,
+      "report": "epsilon_10.json",
+      "runs": 200,
+      "median_relative_error": 0.022013397526792575,
+      "mean_relative_error": 0.021795898385323295,
+      "max_relative_error": 0.037402232328024344,
+      "max_error_run": 114
+    }
+  ]
+}

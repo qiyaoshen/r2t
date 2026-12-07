@@ -1,0 +1,28 @@
+{
+  "database": "r2t_tpch_sf0125",
+  "scale": "0.125",
+  "added_table_counts": {
+    "nation": 25,
+    "part": 25000,
+    "supplier": 1250,
+    "partsupp": 100000
+  },
+  "source_lines": 750594,
+  "joined_rows": 750594,
+  "unique_line_keys": 750594,
+  "verified_customers": 12500,
+  "negative_profit_lines": 7466,
+  "revenue": "25717787902.6372",
+  "cost": "9579801864.48",
+  "nested_profit": "16137986038.1572",
+  "difference": "0.0000",
+  "tbl_sha256": {
+    "nation": "66f96949939fa8fdf1c4ffed1e5f6c2842fe11a14b51fdc6ed1e17460031e8c5",
+    "part": "03ce8b0c68316e96891bf3709d8ed7ce1664ad019937a4ba846cd9158df54d49",
+    "supplier": "b49afcdc3b60b018c41bfc6ad5f1d3d9af9e16d90c02ec072217487d247d8ab9",
+    "partsupp": "7c8d3b23077c479581bffec72b5bf4a7aa3ffe3818b1f3700ad1ef9fb54bf1be",
+    "customer": "11556a73e7b47fe0b31e28ab505218861e18716a7f6d6385b994f72c01a5354c",
+    "orders": "893f5a63d9d7bec076dbbc0e283904aeb81ed247ac4150df9d80a2cb481474af",
+    "lineitem": "c0f99c019a895fd91d92e4b3bb0bd3d2ca4d734a68952dcd507731d12d9af792"
+  }
+}

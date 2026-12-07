@@ -1,0 +1,915 @@
+{
+  "analysis_date": "2026-11-26",
+  "verified_outputs": 9600,
+  "method": "Recorded unchanged RNG draws through existing privatize_candidate; every final max equals saved output exactly",
+  "scope": "Internal synthetic-data diagnostics only; no change to algorithm or query",
+  "extreme_definition": "abs(answer - truth) / truth > 1; all outputs retained",
+  "groups": {
+    "sum": {
+      "all_epsilons": {
+        "n": 4800,
+        "extreme_count": 35,
+        "extreme_fraction": 0.007291666666666667,
+        "winner_j_histogram": {
+          "34": 176,
+          "35": 2670,
+          "36": 1820,
+          "37": 61,
+          "38": 14,
+          "39": 9,
+          "40": 6,
+          "41": 3,
+          "42": 1,
+          "43": 3,
+          "44": 2,
+          "45": 4,
+          "46": 7,
+          "47": 6,
+          "48": 6,
+          "49": 4,
+          "50": 3,
+          "51": 5
+        },
+        "extreme_winner_j_histogram": {
+          "41": 1,
+          "43": 1,
+          "45": 4,
+          "46": 5,
+          "47": 6,
+          "48": 6,
+          "49": 4,
+          "50": 3,
+          "51": 5
+        },
+        "worst": {
+          "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_210836_466825.json",
+          "round": 1,
+          "aggregation": "sum",
+          "epsilon": 0.1,
+          "run_index_1based": 69,
+          "true_units": 257177879026372,
+          "unit_scale": 10000,
+          "answer_units": 2.204335519357294e+17,
+          "relative_error": 856.1248537014543,
+          "winner": {
+            "j": 49,
+            "tau_units": 562949953421312,
+            "truncated_units": 257177879026372.0,
+            "scale_units": 2.8710447624486912e+17,
+            "noise_units": 2.0101036001594703e+18,
+            "shift_units": 1.7899272261027674e+18,
+            "noise_minus_shift_units": 2.2017637405670298e+17,
+            "noise_in_scales": 7.001296623620277,
+            "shift_in_scales": 6.234410725718371
+          }
+        },
+        "largest_error_share": 0.1840296067353451,
+        "extreme_error_share": 0.8817395975021672
+      },
+      "by_epsilon": {
+        "0.1": {
+          "n": 600,
+          "extreme_count": 6,
+          "extreme_fraction": 0.01,
+          "winner_j_histogram": {
+            "34": 172,
+            "35": 405,
+            "36": 14,
+            "37": 1,
+            "38": 1,
+            "39": 1,
+            "43": 1,
+            "46": 2,
+            "47": 1,
+            "49": 1,
+            "51": 1
+          },
+          "extreme_winner_j_histogram": {
+            "43": 1,
+            "46": 2,
+            "47": 1,
+            "49": 1,
+            "51": 1
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_210836_466825.json",
+            "round": 1,
+            "aggregation": "sum",
+            "epsilon": 0.1,
+            "run_index_1based": 69,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 2.204335519357294e+17,
+            "relative_error": 856.1248537014543,
+            "winner": {
+              "j": 49,
+              "tau_units": 562949953421312,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 2.8710447624486912e+17,
+              "noise_units": 2.0101036001594703e+18,
+              "shift_units": 1.7899272261027674e+18,
+              "noise_minus_shift_units": 2.2017637405670298e+17,
+              "noise_in_scales": 7.001296623620277,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.3377144216880915,
+          "extreme_error_share": 0.9036636770446131
+        },
+        "0.2": {
+          "n": 600,
+          "extreme_count": 3,
+          "extreme_fraction": 0.005,
+          "winner_j_histogram": {
+            "34": 4,
+            "35": 563,
+            "36": 22,
+            "37": 5,
+            "38": 2,
+            "40": 1,
+            "41": 1,
+            "45": 1,
+            "47": 1
+          },
+          "extreme_winner_j_histogram": {
+            "41": 1,
+            "45": 1,
+            "47": 1
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_211038_248315.json",
+            "round": 3,
+            "aggregation": "sum",
+            "epsilon": 0.2,
+            "run_index_1based": 197,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 9.477472267284208e+16,
+            "relative_error": 367.51817516981515,
+            "winner": {
+              "j": 47,
+              "tau_units": 140737488355328,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 3.588805953060864e+16,
+              "noise_units": 3.182584480566616e+17,
+              "shift_units": 2.2374090326284592e+17,
+              "noise_minus_shift_units": 9.451754479381571e+16,
+              "noise_in_scales": 8.86808738670369,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.7208755808413527,
+          "extreme_error_share": 0.7346642417933128
+        },
+        "0.4": {
+          "n": 600,
+          "extreme_count": 3,
+          "extreme_fraction": 0.005,
+          "winner_j_histogram": {
+            "35": 562,
+            "36": 25,
+            "37": 3,
+            "38": 3,
+            "39": 1,
+            "40": 3,
+            "46": 1,
+            "47": 1,
+            "48": 1
+          },
+          "extreme_winner_j_histogram": {
+            "46": 1,
+            "47": 1,
+            "48": 1
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_211038_248315.json",
+            "round": 3,
+            "aggregation": "sum",
+            "epsilon": 0.4,
+            "run_index_1based": 173,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 3.905252344649858e+16,
+            "relative_error": 150.85024308600813,
+            "winner": {
+              "j": 47,
+              "tau_units": 140737488355328,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 1.794402976530432e+16,
+              "noise_units": 1.5066579719889517e+17,
+              "shift_units": 1.1187045163142296e+17,
+              "noise_minus_shift_units": 3.879534556747221e+16,
+              "noise_in_scales": 8.396430409974856,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.6067523820009199,
+          "extreme_error_share": 0.7020895703314954
+        },
+        "0.8": {
+          "n": 600,
+          "extreme_count": 7,
+          "extreme_fraction": 0.011666666666666667,
+          "winner_j_histogram": {
+            "35": 550,
+            "36": 36,
+            "37": 3,
+            "38": 1,
+            "39": 1,
+            "41": 1,
+            "42": 1,
+            "45": 2,
+            "47": 1,
+            "48": 1,
+            "49": 1,
+            "50": 2
+          },
+          "extreme_winner_j_histogram": {
+            "45": 2,
+            "47": 1,
+            "48": 1,
+            "49": 1,
+            "50": 2
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_211038_248315.json",
+            "round": 3,
+            "aggregation": "sum",
+            "epsilon": 0.8,
+            "run_index_1based": 29,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 4.556314402317901e+16,
+            "relative_error": 176.16587521318968,
+            "winner": {
+              "j": 49,
+              "tau_units": 562949953421312,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 3.588805953060864e+16,
+              "noise_units": 2.6904686940699856e+17,
+              "shift_units": 2.2374090326284592e+17,
+              "noise_minus_shift_units": 4.530596614415264e+16,
+              "noise_in_scales": 7.496835240632908,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.4228380158991357,
+          "extreme_error_share": 0.8997774328230317
+        },
+        "1.6": {
+          "n": 600,
+          "extreme_count": 4,
+          "extreme_fraction": 0.006666666666666667,
+          "winner_j_histogram": {
+            "35": 448,
+            "36": 139,
+            "37": 5,
+            "39": 3,
+            "40": 1,
+            "46": 1,
+            "49": 1,
+            "51": 2
+          },
+          "extreme_winner_j_histogram": {
+            "46": 1,
+            "49": 1,
+            "51": 2
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_210936_490863.json",
+            "round": 2,
+            "aggregation": "sum",
+            "epsilon": 1.6,
+            "run_index_1based": 19,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 5.90307760851529e+16,
+            "relative_error": 228.53286771254403,
+            "winner": {
+              "j": 51,
+              "tau_units": 2251799813685248,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 7.177611906121728e+16,
+              "noise_units": 5.062554047318184e+17,
+              "shift_units": 4.4748180652569184e+17,
+              "noise_minus_shift_units": 5.877359820612653e+16,
+              "noise_in_scales": 7.053256868068294,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.4473809045519462,
+          "extreme_error_share": 0.950495732744807
+        },
+        "3.2": {
+          "n": 600,
+          "extreme_count": 2,
+          "extreme_fraction": 0.0033333333333333335,
+          "winner_j_histogram": {
+            "35": 140,
+            "36": 438,
+            "37": 16,
+            "38": 2,
+            "39": 1,
+            "45": 1,
+            "46": 2
+          },
+          "extreme_winner_j_histogram": {
+            "45": 1,
+            "46": 1
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_210936_490863.json",
+            "round": 2,
+            "aggregation": "sum",
+            "epsilon": 3.2,
+            "run_index_1based": 190,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 1383515287225864.5,
+            "relative_error": 4.379604546330338,
+            "winner": {
+              "j": 45,
+              "tau_units": 35184372088832,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 560750930165760.0,
+              "noise_units": 4622289021681460.0,
+              "shift_units": 3495951613481967.5,
+              "noise_minus_shift_units": 1126337408199492.5,
+              "noise_in_scales": 8.243034069181293,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.19510096760123105,
+          "extreme_error_share": 0.2793014117785741
+        },
+        "6.4": {
+          "n": 600,
+          "extreme_count": 6,
+          "extreme_fraction": 0.01,
+          "winner_j_histogram": {
+            "35": 2,
+            "36": 569,
+            "37": 15,
+            "38": 3,
+            "40": 1,
+            "43": 1,
+            "44": 2,
+            "46": 1,
+            "47": 1,
+            "48": 2,
+            "49": 1,
+            "51": 2
+          },
+          "extreme_winner_j_histogram": {
+            "47": 1,
+            "48": 2,
+            "49": 1,
+            "51": 2
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_210836_466825.json",
+            "round": 1,
+            "aggregation": "sum",
+            "epsilon": 6.4,
+            "run_index_1based": 142,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 6.010906118442117e+16,
+            "relative_error": 232.7256276161192,
+            "winner": {
+              "j": 51,
+              "tau_units": 2251799813685248,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 1.794402976530432e+16,
+              "noise_units": 1.7172233493681776e+17,
+              "shift_units": 1.1187045163142296e+17,
+              "noise_minus_shift_units": 5.98518833053948e+16,
+              "noise_in_scales": 9.569886875068136,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.6555532107368434,
+          "extreme_error_share": 0.976263159213681
+        },
+        "10.0": {
+          "n": 600,
+          "extreme_count": 4,
+          "extreme_fraction": 0.006666666666666667,
+          "winner_j_histogram": {
+            "36": 577,
+            "37": 13,
+            "38": 2,
+            "39": 2,
+            "41": 1,
+            "43": 1,
+            "47": 1,
+            "48": 2,
+            "50": 1
+          },
+          "extreme_winner_j_histogram": {
+            "47": 1,
+            "48": 2,
+            "50": 1
+          },
+          "worst": {
+            "report": "results/q3_unfiltered_sf0.125_epsilon_20261112_211038_248315.json",
+            "round": 3,
+            "aggregation": "sum",
+            "epsilon": 10.0,
+            "run_index_1based": 121,
+            "true_units": 257177879026372,
+            "unit_scale": 10000,
+            "answer_units": 9123832970713696.0,
+            "relative_error": 34.47674086610732,
+            "winner": {
+              "j": 50,
+              "tau_units": 1125899906842624,
+              "truncated_units": 257177879026372.0,
+              "scale_units": 5742089524897382.0,
+              "noise_units": 4.4665199613742664e+16,
+              "shift_units": 3.5798544522055344e+16,
+              "noise_minus_shift_units": 8866655091687320.0,
+              "noise_in_scales": 7.778562040887178,
+              "shift_in_scales": 6.234410725718371
+            }
+          },
+          "largest_error_share": 0.6420057054713729,
+          "extreme_error_share": 0.9077642512592977
+        }
+      }
+    },
+    "count": {
+      "all_epsilons": {
+        "n": 4800,
+        "extreme_count": 67,
+        "extreme_fraction": 0.013958333333333333,
+        "winner_j_histogram": {
+          "6": 73,
+          "7": 4124,
+          "8": 382,
+          "9": 55,
+          "10": 21,
+          "11": 19,
+          "12": 20,
+          "13": 7,
+          "14": 13,
+          "15": 10,
+          "16": 15,
+          "17": 11,
+          "18": 8,
+          "19": 16,
+          "20": 16,
+          "21": 10
+        },
+        "extreme_winner_j_histogram": {
+          "12": 1,
+          "13": 2,
+          "14": 2,
+          "15": 3,
+          "16": 8,
+          "17": 5,
+          "18": 8,
+          "19": 15,
+          "20": 13,
+          "21": 10
+        },
+        "worst": {
+          "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210855_074920.json",
+          "round": 1,
+          "aggregation": "count",
+          "epsilon": 0.1,
+          "run_index_1based": 162,
+          "true_units": 750594,
+          "unit_scale": 1,
+          "answer_units": 231126021.47945023,
+          "relative_error": 306.9241527103204,
+          "winner": {
+            "j": 21,
+            "tau_units": 2097152,
+            "truncated_units": 750594.0,
+            "scale_units": 440401920.0,
+            "noise_units": 2585251850.453882,
+            "shift_units": 2354876422.974432,
+            "noise_minus_shift_units": 230375427.47945023,
+            "noise_in_scales": 5.870210217189522,
+            "shift_in_scales": 5.3471075307174685
+          }
+        },
+        "largest_error_share": 0.15509457583517794,
+        "extreme_error_share": 0.8820266314065768
+      },
+      "by_epsilon": {
+        "0.1": {
+          "n": 600,
+          "extreme_count": 10,
+          "extreme_fraction": 0.016666666666666666,
+          "winner_j_histogram": {
+            "6": 73,
+            "7": 469,
+            "8": 30,
+            "9": 8,
+            "10": 5,
+            "11": 2,
+            "12": 1,
+            "13": 2,
+            "15": 1,
+            "16": 3,
+            "19": 3,
+            "21": 3
+          },
+          "extreme_winner_j_histogram": {
+            "12": 1,
+            "13": 1,
+            "16": 2,
+            "19": 3,
+            "21": 3
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210855_074920.json",
+            "round": 1,
+            "aggregation": "count",
+            "epsilon": 0.1,
+            "run_index_1based": 162,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 231126021.47945023,
+            "relative_error": 306.9241527103204,
+            "winner": {
+              "j": 21,
+              "tau_units": 2097152,
+              "truncated_units": 750594.0,
+              "scale_units": 440401920.0,
+              "noise_units": 2585251850.453882,
+              "shift_units": 2354876422.974432,
+              "noise_minus_shift_units": 230375427.47945023,
+              "noise_in_scales": 5.870210217189522,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.3424958282942889,
+          "extreme_error_share": 0.8782967667393773
+        },
+        "0.2": {
+          "n": 600,
+          "extreme_count": 10,
+          "extreme_fraction": 0.016666666666666666,
+          "winner_j_histogram": {
+            "7": 564,
+            "8": 19,
+            "9": 3,
+            "10": 1,
+            "11": 2,
+            "12": 1,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 3,
+            "19": 1,
+            "20": 3
+          },
+          "extreme_winner_j_histogram": {
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 3,
+            "19": 1,
+            "20": 3
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_211059_827082.json",
+            "round": 3,
+            "aggregation": "count",
+            "epsilon": 0.2,
+            "run_index_1based": 27,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 104545025.85384679,
+            "relative_error": 138.28305562507398,
+            "winner": {
+              "j": 20,
+              "tau_units": 1048576,
+              "truncated_units": 750594.0,
+              "scale_units": 110100480.0,
+              "noise_units": 692513537.5974548,
+              "shift_units": 588719105.743608,
+              "noise_minus_shift_units": 103794431.85384679,
+              "noise_in_scales": 6.289832138765015,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.3850229232172917,
+          "extreme_error_share": 0.8422788977108688
+        },
+        "0.4": {
+          "n": 600,
+          "extreme_count": 11,
+          "extreme_fraction": 0.018333333333333333,
+          "winner_j_histogram": {
+            "7": 541,
+            "8": 31,
+            "9": 6,
+            "10": 1,
+            "11": 3,
+            "12": 3,
+            "13": 1,
+            "14": 3,
+            "15": 2,
+            "16": 2,
+            "17": 1,
+            "18": 2,
+            "19": 1,
+            "20": 2,
+            "21": 1
+          },
+          "extreme_winner_j_histogram": {
+            "13": 1,
+            "15": 2,
+            "16": 1,
+            "17": 1,
+            "18": 2,
+            "19": 1,
+            "20": 2,
+            "21": 1
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210855_074920.json",
+            "round": 1,
+            "aggregation": "count",
+            "epsilon": 0.4,
+            "run_index_1based": 44,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 110506245.73551571,
+            "relative_error": 146.22505873417015,
+            "winner": {
+              "j": 20,
+              "tau_units": 1048576,
+              "truncated_units": 750594.0,
+              "scale_units": 55050240.0,
+              "noise_units": 404115204.6073197,
+              "shift_units": 294359552.871804,
+              "noise_minus_shift_units": 109755651.73551571,
+              "noise_in_scales": 7.340843647681095,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.4374274305453077,
+          "extreme_error_share": 0.9099246692720477
+        },
+        "0.8": {
+          "n": 600,
+          "extreme_count": 9,
+          "extreme_fraction": 0.015,
+          "winner_j_histogram": {
+            "7": 538,
+            "8": 31,
+            "9": 8,
+            "10": 3,
+            "11": 2,
+            "12": 5,
+            "13": 2,
+            "14": 2,
+            "15": 1,
+            "16": 1,
+            "18": 2,
+            "19": 2,
+            "20": 2,
+            "21": 1
+          },
+          "extreme_winner_j_histogram": {
+            "14": 1,
+            "16": 1,
+            "18": 2,
+            "19": 2,
+            "20": 2,
+            "21": 1
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210855_074920.json",
+            "round": 1,
+            "aggregation": "count",
+            "epsilon": 0.8,
+            "run_index_1based": 185,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 36919607.17460382,
+            "relative_error": 48.187186647646826,
+            "winner": {
+              "j": 20,
+              "tau_units": 1048576,
+              "truncated_units": 750594.0,
+              "scale_units": 27525120.0,
+              "noise_units": 183348789.61050582,
+              "shift_units": 147179776.435902,
+              "noise_minus_shift_units": 36169013.17460382,
+              "noise_in_scales": 6.661144060789047,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.35531874337191455,
+          "extreme_error_share": 0.8881046006461277
+        },
+        "1.6": {
+          "n": 600,
+          "extreme_count": 7,
+          "extreme_fraction": 0.011666666666666667,
+          "winner_j_histogram": {
+            "7": 552,
+            "8": 24,
+            "9": 8,
+            "10": 1,
+            "12": 3,
+            "14": 2,
+            "16": 3,
+            "17": 2,
+            "18": 1,
+            "19": 2,
+            "20": 2
+          },
+          "extreme_winner_j_histogram": {
+            "16": 2,
+            "18": 1,
+            "19": 2,
+            "20": 2
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210955_370290.json",
+            "round": 2,
+            "aggregation": "count",
+            "epsilon": 1.6,
+            "run_index_1based": 104,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 33636281.231810644,
+            "relative_error": 43.812883172275086,
+            "winner": {
+              "j": 20,
+              "tau_units": 1048576,
+              "truncated_units": 750594.0,
+              "scale_units": 13762560.0,
+              "noise_units": 106475575.44976164,
+              "shift_units": 73589888.217951,
+              "noise_minus_shift_units": 32885687.231810644,
+              "noise_in_scales": 7.736611171886746,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.43430994626240293,
+          "extreme_error_share": 0.9123311892140349
+        },
+        "3.2": {
+          "n": 600,
+          "extreme_count": 8,
+          "extreme_fraction": 0.013333333333333334,
+          "winner_j_histogram": {
+            "7": 521,
+            "8": 47,
+            "9": 5,
+            "10": 3,
+            "11": 5,
+            "12": 1,
+            "13": 2,
+            "14": 3,
+            "15": 1,
+            "16": 2,
+            "17": 3,
+            "18": 1,
+            "19": 4,
+            "20": 1,
+            "21": 1
+          },
+          "extreme_winner_j_histogram": {
+            "16": 1,
+            "17": 1,
+            "18": 1,
+            "19": 3,
+            "20": 1,
+            "21": 1
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210855_074920.json",
+            "round": 1,
+            "aggregation": "count",
+            "epsilon": 3.2,
+            "run_index_1based": 4,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 17719228.301414408,
+            "relative_error": 22.60694103791718,
+            "winner": {
+              "j": 19,
+              "tau_units": 524288,
+              "truncated_units": 750594.0,
+              "scale_units": 3440640.0,
+              "noise_units": 35366106.35590216,
+              "shift_units": 18397472.05448775,
+              "noise_minus_shift_units": 16968634.301414408,
+              "noise_in_scales": 10.278932511364792,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.4236660038257257,
+          "extreme_error_share": 0.8750278374277469
+        },
+        "6.4": {
+          "n": 600,
+          "extreme_count": 5,
+          "extreme_fraction": 0.008333333333333333,
+          "winner_j_histogram": {
+            "7": 505,
+            "8": 70,
+            "9": 8,
+            "10": 2,
+            "11": 1,
+            "12": 2,
+            "14": 1,
+            "15": 3,
+            "16": 2,
+            "17": 1,
+            "19": 3,
+            "20": 1,
+            "21": 1
+          },
+          "extreme_winner_j_histogram": {
+            "19": 3,
+            "20": 1,
+            "21": 1
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210955_370290.json",
+            "round": 2,
+            "aggregation": "count",
+            "epsilon": 6.4,
+            "run_index_1based": 144,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 6694901.847326627,
+            "relative_error": 7.919471574948144,
+            "winner": {
+              "j": 19,
+              "tau_units": 524288,
+              "truncated_units": 750594.0,
+              "scale_units": 1720320.0,
+              "noise_units": 15143043.874570502,
+              "shift_units": 9198736.027243875,
+              "noise_minus_shift_units": 5944307.847326627,
+              "noise_in_scales": 8.802457609381104,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.37589679722038494,
+          "extreme_error_share": 0.8431229529826603
+        },
+        "10.0": {
+          "n": 600,
+          "extreme_count": 7,
+          "extreme_fraction": 0.011666666666666667,
+          "winner_j_histogram": {
+            "7": 434,
+            "8": 130,
+            "9": 9,
+            "10": 5,
+            "11": 4,
+            "12": 4,
+            "14": 1,
+            "15": 1,
+            "16": 1,
+            "17": 1,
+            "18": 2,
+            "20": 5,
+            "21": 3
+          },
+          "extreme_winner_j_histogram": {
+            "18": 2,
+            "20": 2,
+            "21": 3
+          },
+          "worst": {
+            "report": "results/q3_count_unfiltered_sf0.125_epsilon_20261112_210855_074920.json",
+            "round": 1,
+            "aggregation": "count",
+            "epsilon": 10.0,
+            "run_index_1based": 97,
+            "true_units": 750594,
+            "unit_scale": 1,
+            "answer_units": 37400288.095390506,
+            "relative_error": 48.82758734467702,
+            "winner": {
+              "j": 21,
+              "tau_units": 2097152,
+              "truncated_units": 750594.0,
+              "scale_units": 4404019.2,
+              "noise_units": 60198458.32513483,
+              "shift_units": 23548764.229744323,
+              "noise_minus_shift_units": 36649694.095390506,
+              "noise_in_scales": 13.668981807603116,
+              "shift_in_scales": 5.3471075307174685
+            }
+          },
+          "largest_error_share": 0.6224484725370705,
+          "extreme_error_share": 0.953464912896202
+        }
+      }
+    }
+  }
+}

@@ -38,7 +38,7 @@ python3 results/q9_budget_sf0125/verify.py
 
 ## 准备数据库
 
-正式实验使用 `r2t_tpch_sf0125`。已有完整实验库可直接跳到下面的只读核验。新机器可按 [README 的编译、生成与导入步骤](../README.md#从-mysql-重新计算) 准备环境和数据。若已有同一批数据，把 SF=0.125 的 `customer.tbl`、`orders.tbl`、`lineitem.tbl`、`nation.tbl`、`part.tbl`、`supplier.tbl`、`partsupp.tbl` 放在 `data/sf0.125/`。归档的 SQL 核验结果含七个文件各自的 SHA-256，可用来确认数据与本实验一致。[已核验的数据与文件摘要](../results/q9_sql_sf0125/result.json)
+正式实验使用 `r2t_tpch_sf0125`。已有完整实验库可直接跳到下面的只读核验。新机器可按 [README 的编译、生成与导入步骤](../README.zh-CN.md#从-mysql-重新计算) 准备环境和数据。若已有同一批数据，把 SF=0.125 的 `customer.tbl`、`orders.tbl`、`lineitem.tbl`、`nation.tbl`、`part.tbl`、`supplier.tbl`、`partsupp.tbl` 放在 `data/sf0.125/`。归档的 SQL 核验结果含七个文件各自的 SHA-256，可用来确认数据与本实验一致。[已核验的数据与文件摘要](../results/q9_sql_sf0125/result.json)
 
 1. **创建基础库。** 当目标数据库尚未创建时，运行下列命令导入 `customer`、`orders` 和 `lineitem`。沿用现有 Q3 三表库时，从第 2 步开始。
 
